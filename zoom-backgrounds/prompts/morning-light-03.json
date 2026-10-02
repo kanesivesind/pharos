@@ -1,0 +1,11 @@
+{
+  "purpose": "05 Morning Light plate, round 02: shadow only, no vignette, neutral stone",
+  "prompt": "Photorealistic photograph of an empty, softly textured limewash plaster wall filling the entire frame edge to edge, shot straight on at eye level from about three meters away. The plaster is a light, slightly warm greige stone color, like pale oat and limestone, fairly neutral rather than yellow or tan, with subtle hand-troweled mottling. The whole wall is evenly exposed edge to edge with absolutely no vignette: the top corners are as light as the center. Gentle early-morning sunlight comes from a window out of frame on the left and falls on the left third of the wall as four soft, slightly blurred rectangles of warm light, divided by the soft cross-shaped shadow of one vertical and one horizontal window mullion; the light patches are only moderately brighter than the wall, not glowing. On the lower right of the wall falls a second, fainter patch of sunlight crossed by the very soft, out-of-focus shadow of a few olive leaves; only shadow, no visible plant. The center of the wall and the entire upper right area are plain and calm. Nothing else in the scene: no floor, no ceiling line, no furniture, no objects, no frames, no plants, no people. Quiet, natural and premium. Shot on a full-frame camera with a 50mm lens, slightly soft focus, natural color, gentle contrast, not glossy.",
+  "negative_prompt": "people, person, text, letters, logos, signage, furniture, picture frames, real plants, green leaves, potted plant, window visible in frame, floor, ceiling, skirting board, vignette, dark corners, harsh sharp shadows, orange or yellow color cast, grey concrete, cracks, stains, cartoon, illustration, 3d render, oversaturated",
+  "settings": {
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "lighting": "soft early morning sun through a window",
+    "color_grading": "natural neutral warm"
+  }
+}

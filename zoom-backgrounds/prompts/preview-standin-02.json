@@ -1,0 +1,11 @@
+{
+  "purpose": "Second stand-in for preview tests only: long light-blonde hair, black blazer (the brief's hardest case)",
+  "prompt": "Photorealistic webcam-style video call frame, 16:9, of a female financial advisor in her mid thirties seated at a desk facing the camera, framed from mid-chest up and centered horizontally, the top of her head about one fifth of the way down the frame. She has long, wavy, light golden-blonde hair falling past her shoulders, wears a black blazer over a white lace top, warm composed smile, looking straight into the lens. Plain flat medium gray seamless studio backdrop behind her with nothing else in the scene. Soft even front lighting, natural skin texture, sharp focus, realistic laptop webcam perspective at eye level.",
+  "negative_prompt": "text, logos, watermark, hands in frame, headphones, glasses, extra people, busy background, props, harsh shadows, cartoon, illustration, 3d render, plastic skin, oversaturated",
+  "settings": {
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "lighting": "soft even front",
+    "color_grading": "natural neutral"
+  }
+}
