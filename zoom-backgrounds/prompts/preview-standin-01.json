@@ -1,0 +1,6 @@
+{
+  "purpose": "Stand-in person for preview mockups only (not part of any background): webcam framing, plain backdrop so it can be cut out",
+  "prompt": "Photorealistic webcam-style video call frame, 16:9, of a male financial advisor in his late thirties seated at a desk facing the camera, framed from mid-chest up and centered horizontally, the top of his head about one fifth of the way down the frame, eyes about 38 percent down the frame, shoulders filling roughly the middle half of the frame width. He wears a navy blue suit jacket, crisp white shirt and a light blue tie, short dark hair, neatly trimmed beard, warm composed expression with a light smile, looking straight into the lens. Plain flat light gray seamless studio backdrop behind him with nothing else in the scene. Soft even front lighting from a ring light, natural skin texture, sharp focus, realistic laptop webcam perspective at eye level.",
+  "negative_prompt": "text, logos, watermark, hands in frame, headphones, microphone, glasses glare, extra people, busy background, props, harsh shadows, cartoon, illustration, 3d render, plastic skin, oversaturated",
+  "settings": { "resolution": "2K", "aspect_ratio": "16:9", "lighting": "soft even front", "color_grading": "natural neutral" }
+}

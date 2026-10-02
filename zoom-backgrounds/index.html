@@ -1,0 +1,221 @@
+<title>Pharos Zoom Backgrounds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&family=Montserrat:wght@600&display=swap">
+<style>
+  /* Layout: the signature's three bands. Navy masthead with the gold rule, white body of large
+     side-by-side previews (image left, notes right), navy footer. Single light theme: Pharos lives in white and navy. */
+  :root {
+    --navy: #164A7B;
+    --navy-ink: #0f3a63;
+    --gold: #c8a14a;
+    --gold-text: #9a7a2e;
+    --ink: #2a2a2a;
+    --muted: #555;
+    --rule: #e6e9ee;
+    --frame: #d7dde5;
+    --paper: #ffffff;
+    --tint: #fafbfc;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: Arial, Helvetica, sans-serif;
+    --label: Montserrat, Arial, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); }
+  .wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 48px); }
+  .eyebrow { font: 600 12px/1.4 var(--label); letter-spacing: 2.4px; text-transform: uppercase; color: var(--gold); margin: 0; }
+  h1, h2, h3 { font-family: var(--serif); color: var(--navy); text-wrap: balance; margin: 0; letter-spacing: -0.2px; }
+
+  .mast { background: var(--navy); border-bottom: 3px solid var(--gold); color: #fff; }
+  .mast .wrap { padding-block: clamp(40px, 7vw, 72px) clamp(32px, 5vw, 52px); display: grid; gap: 16px; }
+  .mast h1 { color: #fff; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; }
+  .mast p { margin: 0; max-width: 62ch; color: rgba(255,255,255,.82); font-size: 17px; }
+
+  section { padding-block: clamp(40px, 6vw, 64px); }
+  section + section { border-top: 1px solid var(--rule); }
+  .sec-head { display: grid; gap: 8px; margin-bottom: 28px; }
+  .sec-head h2 { font-size: clamp(26px, 3.4vw, 34px); line-height: 1.15; }
+  .sec-head p { margin: 0; color: var(--muted); max-width: 66ch; }
+
+  .rules { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 40px; }
+  .rules li { border-top: 3px solid var(--gold); padding-block: 16px 24px; min-width: 0; }
+  .rules h3 { font-size: 19px; line-height: 1.3; margin-bottom: 6px; }
+  .rules p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  .toggle { display: inline-flex; border: 1px solid var(--frame); border-radius: 3px; overflow: hidden; margin-bottom: 32px; }
+  .toggle button { font: 600 14px/1 var(--sans); padding: 11px 18px; border: 0; background: var(--paper); color: var(--navy); cursor: pointer; }
+  .toggle button + button { border-left: 1px solid var(--frame); }
+  .toggle button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+  .toggle button:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+  .opts { display: grid; gap: clamp(40px, 6vw, 72px); }
+  .opt { display: grid; gap: 22px; }
+  .opt figure { margin: 0; border: 1px solid var(--frame); line-height: 0; background: var(--tint); }
+  .opt img { width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .opt .notes { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 10px 48px; min-width: 0; }
+  .opt .notes > * { grid-column: 1; }
+  .opt .num { font: 700 15px/1 var(--serif); color: var(--gold-text); letter-spacing: .5px; }
+  .opt h3 { font-size: clamp(24px, 2.6vw, 30px); line-height: 1.15; }
+  .opt p { margin: 0; color: var(--ink); font-size: 15.5px; }
+  .opt dl { grid-column: 2; grid-row: 1 / span 3; align-self: start; margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 8px 14px; border-left: 1px solid var(--rule); padding-left: 24px; font-size: 14px; }
+  .opt dt { font: 600 11px/1.9 var(--label); letter-spacing: 1.6px; text-transform: uppercase; color: var(--gold-text); }
+  .opt dd { margin: 0; color: var(--muted); }
+  .standin { margin-top: 28px; font-size: 13.5px; color: var(--muted); }
+
+  .setup { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 48px; }
+  .setup > div { min-width: 0; }
+  .setup h3 { font-size: 21px; margin-bottom: 10px; }
+  .setup ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; font-size: 15px; }
+  .setup b { color: var(--navy); }
+  .note { margin-top: 28px; background: var(--tint); border-top: 3px solid var(--gold); padding: 18px 22px; font-size: 15px; max-width: 80ch; }
+  .note p { margin: 0; }
+  .note p + p { margin-top: 8px; }
+
+  .foot { background: var(--navy); color: rgba(255,255,255,.8); border-top: 3px solid var(--gold); font-size: 14px; }
+  .foot .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
+
+  @media (max-width: 820px) {
+    .opt .notes { grid-template-columns: minmax(0, 1fr); }
+    .opt dl { grid-column: 1; grid-row: auto; border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 14px; margin-top: 4px; }
+  }
+  @media (prefers-reduced-motion: no-preference) { .opt img { transition: opacity .2s; } }
+</style>
+
+<header class="mast">
+  <div class="wrap">
+    <p class="eyebrow">Pharos Wealth Partners · Video call backgrounds</p>
+    <h1>Five Zoom backgrounds to choose from</h1>
+    <p>Each one is built from the Pharos brand you already use: the navy and gold, the lighthouse, your LinkedIn banner and your presentation. Pick the one you like and we'll send the final file with setup steps. They work in Microsoft Teams too.</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The options</p>
+        <h2>Shown with someone on a call</h2>
+        <p>A background is mostly hidden by the person in front of it, so judge them with a person in frame. Switch to "Background only" to see the full image.</p>
+      </div>
+      <div class="toggle" role="group" aria-label="Preview mode">
+        <button type="button" id="mode-person" aria-pressed="true" data-mode="person">With a person</button>
+        <button type="button" id="mode-clean" aria-pressed="false" data-mode="clean">Background only</button>
+      </div>
+
+      <div class="opts">
+        <article class="opt">
+          <figure><img src="previews/01-open-sea.jpg" data-person="previews/01-open-sea.jpg" data-clean="exports/01-open-sea.jpg" alt="Option 1, Open Sea: navy sky over a still horizon with the Pharos and Northwestern Mutual logos in the top right" width="1920" height="1080"></figure>
+          <div class="notes">
+            <span class="num">Option 1</span>
+            <h3>Open Sea</h3>
+            <p>The navy sky and still horizon from your LinkedIn banner. The sky lightens behind your head so a navy suit stands out instead of blending in. It carries the banner's line, "A fixed point in shifting markets."</p>
+            <dl><dt>Matches</dt><dd>LinkedIn banner</dd><dt>Best for</dt><dd>A consistent look across social and calls</dd></dl>
+          </div>
+        </article>
+
+        <article class="opt">
+          <figure><img src="previews/02-studio.jpg" data-person="previews/02-studio.jpg" data-clean="exports/02-studio.jpg" alt="Option 2, Studio: warm grey backdrop with the navy Pharos logo top left and a faint lighthouse at the right edge" width="1920" height="1080"></figure>
+          <div class="notes">
+            <span class="num">Option 2</span>
+            <h3>Studio</h3>
+            <p>The warm grey backdrop from your team headshots, with a faint lighthouse at the right edge. On a call you look the way you do in your portraits. It's the quietest option and gives dark suits the most contrast.</p>
+            <dl><dt>Matches</dt><dd>Team headshots, email signatures</dd><dt>Best for</dt><dd>Long client reviews where you want nothing competing with you</dd></dl>
+          </div>
+        </article>
+
+        <article class="opt">
+          <figure><img src="previews/03-lighthouse-point.jpg" data-person="previews/03-lighthouse-point.jpg" data-clean="exports/03-lighthouse-point.jpg" alt="Option 3, Lighthouse Point: a softly focused coastal lighthouse at sunset, standing to the right of the speaker" width="1920" height="1080"></figure>
+          <div class="notes">
+            <span class="num">Option 3</span>
+            <h3>Lighthouse Point</h3>
+            <p>The lighthouse photo from your presentation cover, reframed so the lighthouse stands beside you rather than behind your head. It's softened slightly, like a camera focused on you, so the hillside doesn't pull attention from your face.</p>
+            <dl><dt>Matches</dt><dd>Presentation cover</dd><dt>Best for</dt><dd>Prospect meetings where you'll share the presentation</dd></dl>
+          </div>
+        </article>
+
+        <article class="opt">
+          <figure><img src="previews/04-the-office.jpg" data-person="previews/04-the-office.jpg" data-clean="exports/04-the-office.jpg" alt="Option 4, The Office: a navy-paneled office with walnut shelves and the Pharos logo on the wall" width="1920" height="1080"></figure>
+          <div class="notes">
+            <span class="num">Option 4</span>
+            <h3>The Office</h3>
+            <p>A navy-paneled advisor's office with walnut shelves, a brass lamp and the Pharos sign on the wall. It reads as a real room, which helps when you take calls from home. The room is AI-generated, so it doesn't show anyone's actual office.</p>
+            <dl><dt>Matches</dt><dd>Brand colors</dd><dt>Best for</dt><dd>Calls from home that should feel like the office</dd></dl>
+          </div>
+        </article>
+
+        <article class="opt">
+          <figure><img src="previews/05-beacon.jpg" data-person="previews/05-beacon.jpg" data-clean="exports/05-beacon.jpg" alt="Option 5, Beacon: a navy band with the gold-ringed lighthouse medallion, its gold beam fanning across the top of an ivory field" width="1920" height="1080"></figure>
+          <div class="notes">
+            <span class="num">Option 5</span>
+            <h3>Beacon</h3>
+            <p>The beacon from your Strategic Partners page: the lighthouse medallion in a navy band, its beam fanning across the top of the frame above your head. The ivory field behind you keeps a dark suit crisp.</p>
+            <dl><dt>Matches</dt><dd>Presentation, Strategic Partners page</dd><dt>Best for</dt><dd>The most distinctly Pharos look</dd></dl>
+          </div>
+        </article>
+      </div>
+      <p class="standin">The person in the previews is an AI stand-in at typical laptop-camera framing. He isn't part of the background files.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How they were designed</p>
+        <h2>What makes a background work on a call</h2>
+      </div>
+      <ul class="rules">
+        <li><h3>1920 × 1080, widescreen</h3><p>Zoom's recommended size and shape. The image matches your camera, so nothing gets stretched or blurred. Teams uses the same size.</p></li>
+        <li><h3>A quiet middle</h3><p>Your head and shoulders cover the center. Logos sit in the top corners, clear of your head and of the name label Zoom puts in the bottom-left.</p></li>
+        <li><h3>Contrast with a dark suit</h3><p>Navy and black jackets disappear into a dark navy wall and make the cut-out edges around you more visible. Every option keeps a lighter tone behind your shoulders.</p></li>
+        <li><h3>Big and simple</h3><p>Zoom usually sends video at about 720p and compresses it. Fine print, thin lines and small patterns turn to mush, so the type is large and the lines are heavy.</p></li>
+        <li><h3>Backward only to you</h3><p>Zoom mirrors your own preview, so the logo looks reversed on your screen. Everyone else in the meeting sees it the right way round.</p></li>
+        <li><h3>Northwestern Mutual on every one</h3><p>Each option carries the NM wordmark beside Pharos, the same pairing as your email signatures.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Once you've picked</p>
+        <h2>Setting it up</h2>
+      </div>
+      <div class="setup">
+        <div>
+          <h3>Zoom</h3>
+          <ol>
+            <li>Open Zoom and go to <b>Settings</b> → <b>Background &amp; Effects</b> → <b>Virtual Backgrounds</b>.</li>
+            <li>Click <b>+</b> → <b>Add Image</b> and choose the file.</li>
+            <li>Leave <b>Mirror my video</b> on. The logo only looks backward to you.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Microsoft Teams</h3>
+          <ol>
+            <li>On the screen before you join, open <b>Effects and avatars</b> (or <b>Background filters</b>).</li>
+            <li>Choose <b>Add new</b> and upload the file.</li>
+            <li>Select it. Teams remembers it for your next meetings.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="note">
+        <p><b>For the cleanest edges:</b> sit an arm's length or more from the wall behind you and face a window or lamp. Even light on your face helps Zoom separate you from the room.</p>
+        <p><b>Compliance:</b> Option 1 includes the line from your LinkedIn banner. If backgrounds need review, send compliance the one you choose.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>Prepared for Pharos Wealth Partners</span><span>October 2026</span></div>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('.toggle button');
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    const mode = btn.dataset.mode;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    document.querySelectorAll('.opt img').forEach(img => { img.src = img.dataset[mode]; });
+  }));
+</script>

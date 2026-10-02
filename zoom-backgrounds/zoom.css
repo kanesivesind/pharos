@@ -1,0 +1,29 @@
+/* Pharos Zoom backgrounds — shared frame. Every page is one 1920×1080 background.
+   Safe zone: the speaker covers roughly x 420–1500 below y 220 (head ~x 760–1160).
+   Brand marks live in the top corners; the bottom-left is where Zoom draws the name label.
+   Video calls compress to ~720p, so no type under ~20px and no rules under 3px. */
+@font-face { font-family: "Source Serif"; src: url(../deck/fonts/sourceserif-normal.woff2) format("woff2"); font-weight: 200 900; }
+@font-face { font-family: "Source Serif"; src: url(../deck/fonts/sourceserif-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; }
+@font-face { font-family: "Montserrat"; src: url(../deck/fonts/montserrat-normal.woff2) format("woff2"); font-weight: 100 900; }
+
+:root {
+  --navy: #164A7B;
+  --navy-deep: #0e3358;
+  --gold: #c8a14a;
+  --ivory: #f5f2eb;
+  --serif: "Source Serif", Georgia, serif;
+  --label: "Montserrat", Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--navy); }
+.bg { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+.bg > * { position: absolute; }
+
+/* Corner logo stack: Pharos over a short gold rule over Northwestern Mutual */
+.stack { display: flex; flex-direction: column; gap: 22px; }
+.stack--right { align-items: flex-end; }
+.stack .ph { width: 330px; }
+.stack .nm { width: 250px; }
+.stack .rule { width: 64px; height: 4px; background: var(--gold); }
+
+.eyebrow { font: 600 20px/1 var(--label); letter-spacing: 6px; text-transform: uppercase; }
