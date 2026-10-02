@@ -54,11 +54,13 @@ soundings = []
 for x, y in cands:
     d = H_at(x, y)
     band = lambda z: sum(z > L for L in DEPTHS)                     # which depth band a point is in
-    box = [H_at(x + dx, y + dy) for dx in (-34, -17, 0, 17, 34) for dy in (-20, 0, 20)]
+    box = [H_at(x + dx, y + dy) for dx in (-20, -10, 0, 10, 20) for dy in (-13, 0, 13)]   # the real glyph box of two 31px italic digits
     if d > -0.04 or any(band(z) != band(d) or z > -0.04 for z in box) or any(   # no contour through the numeral's box
         a <= x <= c and b <= y <= e for a, b, c, e in keep_out):
         continue
     depth = int(round(-d * 95))
+    if y < 200 and sum(s[1] < 200 for s in soundings) >= 3:   # no crown of numbers above the head
+        continue
     if depth not in {s[2] for s in soundings} and all((x - sx) ** 2 + (y - sy) ** 2 > 230 ** 2 for sx, sy, _ in soundings):
         soundings.append((x, y, depth))
     if len(soundings) == 9:
