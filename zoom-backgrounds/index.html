@@ -10,7 +10,7 @@
     --navy: #164A7B;
     --navy-ink: #0f3a63;
     --gold: #c8a14a;
-    --gold-text: #9a7a2e;
+    --gold-text: #8a6c24;
     --ink: #2a2a2a;
     --muted: #555;
     --rule: #e6e9ee;
@@ -25,19 +25,20 @@
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); }
   .wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 48px); }
-  .eyebrow { font: 700 12px/1.4 var(--label); letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin: 0; }
+  .eyebrow { font: 700 12px/1.4 var(--label); letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin: 0; }
   h1, h2, h3 { font-family: var(--serif); color: var(--navy); text-wrap: balance; margin: 0; letter-spacing: -0.2px; }
 
   .mast { background: var(--navy); border-bottom: 3px solid var(--gold); color: #fff; }
   .mast .wrap { padding-block: clamp(40px, 7vw, 72px) clamp(32px, 5vw, 52px); display: grid; gap: 16px; }
   .mast h1 { color: #fff; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; }
-  .mast p { margin: 0; max-width: 62ch; color: rgba(255,255,255,.82); font-size: 17px; }
+  .mast p:not(.eyebrow) { margin: 0; max-width: 62ch; color: rgba(255,255,255,.82); font-size: 17px; text-wrap: pretty; }
+  .mast .eyebrow { color: rgba(255,255,255,.82); }
 
   section { padding-block: clamp(40px, 6vw, 64px); }
   section + section { border-top: 1px solid var(--rule); }
   .sec-head { display: grid; gap: 8px; margin-bottom: 28px; }
   .sec-head h2 { font-size: clamp(26px, 3.4vw, 34px); line-height: 1.15; }
-  .sec-head p { margin: 0; color: var(--muted); max-width: 66ch; }
+  .sec-head p:not(.eyebrow) { margin: 0; color: var(--muted); max-width: 66ch; }
 
   .rules { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 40px; }
   .rules li { border-top: 3px solid var(--gold); padding-block: 16px 24px; min-width: 0; }
@@ -58,11 +59,11 @@
   .opt .notes > * { grid-column: 1; }
   .opt .num { font: 700 15px/1 var(--serif); color: var(--gold-text); letter-spacing: .5px; }
   .opt h3 { font-size: clamp(24px, 2.6vw, 30px); line-height: 1.15; }
-  .opt p { margin: 0; color: var(--ink); font-size: 15.5px; }
+  .opt p { margin: 0; color: var(--ink); font-size: 15.5px; text-wrap: pretty; }
   .opt .notes dl { grid-column: 2; grid-row: 1 / span 3; align-self: start; margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 8px 14px; border-left: 1px solid var(--rule); padding-left: 24px; font-size: 14px; }
   .opt dt { font: 700 11px/1.9 var(--label); letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-text); }
   .opt dd { margin: 0; color: var(--muted); }
-  .standin { margin-top: 28px; font-size: 13.5px; color: var(--muted); }
+  .standin { margin-top: 28px; font-size: 13.5px; color: var(--muted); max-width: 80ch; }
 
   .setup { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 48px; }
   .setup > div { min-width: 0; }
@@ -150,8 +151,8 @@
           <div class="notes">
             <span class="num">Option 5</span>
             <h3>Morning Light</h3>
-            <p>A limewash wall in low morning sun, with window light on one side and the shadow of an olive branch on the other. It reads as a real room without any props, and the stone behind you is neutral, so dark suits stand out and light hair stays distinct.</p>
-            <dl><dt>Matches</dt><dd>The same navy and gold logo pairing as the other four</dd><dt>Best for</dt><dd>Calls where you want a natural, quiet setting</dd></dl>
+            <p>A limewash wall in low morning sun, with window light on one side and the shadow of an olive branch on the other. It reads as a real wall, with no props, and the stone behind you is neutral, so dark suits stand out and light hair stays distinct.</p>
+            <dl><dt>Matches</dt><dd>The same Pharos and Northwestern Mutual logo pairing as the other four</dd><dt>Best for</dt><dd>Calls where you want a natural, quiet setting</dd></dl>
           </div>
         </article>
       </div>
