@@ -53,7 +53,9 @@ cands = rng.uniform([60, 60], [W - 60, H - 60], size=(4000, 2))
 soundings = []
 for x, y in cands:
     d = H_at(x, y)
-    if d > -0.04 or min(abs(d - L) for L in DEPTHS) < 0.022 or any(   # not on a contour line
+    band = lambda z: sum(z > L for L in DEPTHS)                     # which depth band a point is in
+    box = [H_at(x + dx, y + dy) for dx in (-34, -17, 0, 17, 34) for dy in (-20, 0, 20)]
+    if d > -0.04 or any(band(z) != band(d) or z > -0.04 for z in box) or any(   # no contour through the numeral's box
         a <= x <= c and b <= y <= e for a, b, c, e in keep_out):
         continue
     depth = int(round(-d * 95))
@@ -68,7 +70,7 @@ iy, ix = np.argwhere(band)[np.argmin(np.argwhere(band)[:, 1])]
 lx, ly = ix / gw * W + 6, iy / gh * H
 
 spans = "\n".join(f'  <span class="snd" style="left:{x:.0f}px;top:{y:.0f}px">{d}</span>' for x, y, d in soundings)
-ticks = "".join(f'<line x1="0" y1="-250" x2="0" y2="{-232 if i % 10 else -214}" transform="rotate({i * 5})"/>' for i in range(72))
+ticks = "".join(f'<line x1="0" y1="-250" x2="0" y2="{-232 if i % 9 else -212}" transform="rotate({i * 5})"/>' for i in range(72))
 html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>04 The Chart</title>
 <link rel="stylesheet" href="../zoom.css">
 <style>
@@ -94,7 +96,7 @@ html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>04 
     </g>
     <path d="M0 -190 L16 0 L0 190 L-16 0 Z M-190 0 L0 -16 L190 0 L0 16 Z" fill="rgba(22,74,123,.30)"/>
     <path d="M0 -112 L9 0 L0 112 L-9 0 Z M-112 0 L0 -9 L112 0 L0 9 Z" fill="rgba(22,74,123,.24)" transform="rotate(45)"/>
-    <path d="M0 -190 L16 0 L-16 0 Z" fill="rgba(22,74,123,.55)"/>
+    <path d="M0 -190 L16 0 L-16 0 Z" fill="rgba(22,74,123,.45)"/>
   </svg>
   <div class="stack">
     <img class="ph" src="../assets/pharos-h-navy.png" alt="Pharos Wealth Partners">
