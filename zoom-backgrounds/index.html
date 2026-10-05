@@ -1,3 +1,7 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <title>Pharos Zoom Backgrounds</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,6 +87,8 @@
   }
   @media (prefers-reduced-motion: no-preference) { .opt img { transition: opacity .2s; } }
 </style>
+</head>
+<body>
 
 <header class="mast">
   <div class="wrap">
@@ -222,3 +228,5 @@
     document.querySelectorAll('.opt img').forEach(img => { img.src = img.dataset[mode]; });
   }));
 </script>
+</body>
+</html>
