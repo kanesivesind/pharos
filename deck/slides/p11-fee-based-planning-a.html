@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p11 · Fee-Based Financial Planning · Option A (columns)</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+  /* ===== PRICES — edit these three lines (placeholders until approved) ===== */
+  :root {
+    --price-foundation:   "$1,500";
+    --price-optimization: "$3,500";
+    --price-strategic:    "$6,500";
+    --price-note:         "per year";
+  }
+  /* Set to none to hide every price slot (the currently approved version has no prices). */
+  .price { display: flex; }
+
+  .title { font-size: 44px; }
+
+  /* shared inclusions strip */
+  .incl {
+    position: absolute; left: var(--margin); right: var(--margin); top: 214px;
+    background: var(--pale); border-top: 3px solid var(--gold);
+    padding: 18px 26px 20px; display: grid; grid-template-columns: 250px 1fr; gap: 28px; align-items: start;
+  }
+  .incl__lead { font: 500 16.5px/1.45 var(--body); color: var(--navy); margin: 0; }
+  .incl__items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 26px; }
+  .incl__items li { position: relative; padding-left: 26px; font: 400 15.5px/1.38 var(--body); color: var(--ink); }
+  .incl__items .chk { position: absolute; left: 0; top: 1px; width: 18px; height: 18px; color: var(--gold); }
+
+  /* tier cards */
+  .tiers {
+    position: absolute; left: var(--margin); right: var(--margin); top: 384px; bottom: 159px;
+    display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto auto 1fr; column-gap: 24px; row-gap: 0;
+  }
+  .tier {
+    position: relative; padding: 24px 30px 24px; border-top: 4px solid var(--gold);
+    background: var(--white); border-left: 1px solid var(--hair); border-right: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
+    display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start;
+  }
+  .tier--2 { background: var(--pale); border-color: var(--pale-2); border-top-color: var(--gold); }
+  .tier--3 { background: var(--navy); border-color: var(--navy); border-top-color: var(--gold); color: #fff; }
+
+  .tier__head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; }
+  .tier__n {
+    font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60;
+    font-size: 64px; line-height: .9; letter-spacing: -0.03em; color: var(--gold); min-width: 44px;
+  }
+  .tier__name { font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 29px; line-height: 1.05; letter-spacing: -0.015em; color: var(--navy); margin: 0; }
+  .tier__meet { font: 700 11.5px/1 var(--label); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-mute); margin-top: 8px; }
+  .tier--3 .tier__name { color: #fff; }
+  .tier--3 .tier__meet { color: var(--gold-soft); }
+
+  .price { flex-direction: column; align-items: flex-end; }
+  .price__amt { font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 30px; line-height: 1; color: var(--navy); letter-spacing: -0.01em; }
+  .price__per::before { content: var(--price-note); }
+  .price__per { font: 400 12.5px/1 var(--body); color: var(--ink-mute); margin-top: 6px; letter-spacing: .02em; }
+  .tier--3 .price__amt { color: #fff; } .tier--3 .price__per { color: rgba(255,255,255,.75); }
+  .tier--1 .price__amt::before { content: var(--price-foundation); }
+  .tier--2 .price__amt::before { content: var(--price-optimization); }
+  .tier--3 .price__amt::before { content: var(--price-strategic); }
+
+  .tier hr { border: 0; border-top: 1px solid var(--hair); margin: 18px 0 16px; }
+  .tier--3 hr { border-top-color: rgba(255,255,255,.22); }
+  .tier .list { font: 400 17px/1.38 var(--body); }
+  .tier .list li + li { margin-top: 5px; }
+  .tier--3 .list li::before { background: var(--gold); }
+  .tier .feat { padding-bottom: 22px; }
+  .fit { padding-top: 0; }
+  .fit__label { font: 700 12px/1 var(--label); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 11px; }
+  .tier--2 .fit__label, .tier--1 .fit__label { color: #b8913c; }
+  .tier .fit .list { font-size: 16.5px; color: var(--ink-soft); }
+  .tier--3 .fit .list { color: rgba(255,255,255,.86); }
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="wm wm--soft"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Fee-Based Financial Planning</p>
+    <h1 class="title">Planning Solutions Tailored to Different Stages and Needs</h1>
+  </header>
+
+  <div class="incl">
+    <p class="incl__lead">Fee-Based Plans include the following, the level of detail is determined by the tier:</p>
+    <ul class="incl__items">
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Personalized strategies for financial independence planning</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Goal planning</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Investment review - asset allocation and strategy alignment</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Risk management audit</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Tax planning strategies</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Aligning assets properly for best outcomes in distribution phase of life</li>
+      <li><svg class="chk" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg>Action plan summary</li>
+    </ul>
+  </div>
+
+  <div class="tiers">
+    <article class="tier tier--1">
+      <div class="tier__head">
+        <div class="tier__n">1</div>
+        <div><h2 class="tier__name">Foundation Plan</h2><div class="tier__meet">annual meeting</div></div>
+        <div class="price"><span class="price__amt"></span><span class="price__per"></span></div>
+      </div>
+      <div class="feat"><hr>
+      <ul class="list">
+        <li>Planning support</li>
+        <li>Optional annual renewal</li>
+        <li>Basic financial projections</li>
+        <li>Establish goals, debt, budget analysis</li>
+      </ul></div>
+      <div class="fit">
+        <p class="fit__label">Best Fit For</p>
+        <ul class="list">
+          <li>Early life planning strategies</li>
+          <li>Family planning</li>
+          <li>Accumulation phase</li>
+          <li>Younger clients or relatively straightforward financial situations</li>
+          <li>Assets include retirement accounts and a few other investments</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tier tier--2">
+      <div class="tier__head">
+        <div class="tier__n">2</div>
+        <div><h2 class="tier__name">Optimization Plan</h2><div class="tier__meet">annual meetings</div></div>
+        <div class="price"><span class="price__amt"></span><span class="price__per"></span></div>
+      </div>
+      <div class="feat"><hr>
+      <ul class="list">
+        <li>Planning support</li>
+        <li>Optional annual renewal</li>
+        <li>Goal funding, exploring spending capacity</li>
+        <li>In depth tax planning strategies</li>
+        <li>Complex situations including aligning assets for distribution phase</li>
+      </ul></div>
+      <div class="fit">
+        <p class="fit__label">Best Fit For</p>
+        <ul class="list">
+          <li>Accumulation or simple divestment phases</li>
+          <li>Business owners/rental properties</li>
+          <li>Mid-career professionals, growing families, and individuals or couples with more complexity</li>
+          <li>Assets include retirement accounts and multiple outside investments</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="tier tier--3">
+      <div class="tier__head">
+        <div class="tier__n">3–4</div>
+        <div><h2 class="tier__name">Strategic Plan</h2><div class="tier__meet">annual meetings</div></div>
+        <div class="price"><span class="price__amt"></span><span class="price__per"></span></div>
+      </div>
+      <div class="feat"><hr>
+      <ul class="list">
+        <li>Full financial plan</li>
+        <li>Optional annual renewal</li>
+        <li>Coordination with your existing tax and estate planning teams</li>
+        <li>Detailed asset location and allocation strategies</li>
+        <li>Spending capacity analysis</li>
+      </ul></div>
+      <div class="fit">
+        <p class="fit__label">Best Fit For</p>
+        <ul class="list">
+          <li>Pre-retirement or divestment phase</li>
+          <li>Entering or in strategic distribution</li>
+          <li>Tax sensitive/fluid income levels</li>
+          <li>High net worth individuals, executives, or families seeking multi-generational planning or financial optimization</li>
+          <li>Assets include multiple retirement and outside investment accounts</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <div class="band__note"><p>A Fee-Based Financial Planning Engagement ends one year from the effective date unless the agreement has been terminated by you or NMWMC prior to that date. The planning engagement can be renewed with a newly signed agreement. See the Financial Planning Services disclosure Brochure and Financial Planning Services Client Agreement for full details regarding the agreement and its terms &amp; conditions. The Fee-Based Financial Planning Services do not include implementation and monitoring services. If you decide to implement any of the recommendations made in your Fee-Based Financial Plan, you may work with your Advisor to do so at NMWMC or one of its affiliates, or you may elect to implement the recommendations at any other financial institution of your choosing.</p></div>
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

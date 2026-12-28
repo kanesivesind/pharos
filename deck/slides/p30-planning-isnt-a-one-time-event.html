@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p30 · Planning isn’t a one time event</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+.ico { display: inline-block; flex: none; }
+  .scene { position: absolute; left: 0; right: 0; top: 214px; height: 786px;
+           background: url(../assets/gen/p30-landscape.jpg) center bottom / 1920px auto no-repeat; }
+  .scene::after { content: ""; position: absolute; inset: -4px 0 0 0;
+           background: linear-gradient(180deg, #fff 0, #fff 12px, rgba(255,255,255,.96) 104px, rgba(255,255,255,.66) 160px, rgba(255,255,255,0) 204px); }
+  .tag { position: absolute; right: var(--margin); top: 140px; width: 960px; margin: 0; text-align: right;
+         font-family: var(--display); font-style: italic; font-weight: 600; font-variation-settings: "opsz" 60;
+         font-size: 25px; line-height: 1.3; color: var(--navy); }
+  .q { position: absolute; top: 236px; width: 560px; text-align: center; }
+  .q h2 { font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 39px; line-height: 1.08;
+          letter-spacing: -0.015em; color: var(--navy); margin: 0; }
+  .q__k { display: inline-flex; align-items: center; gap: 9px; margin: 16px 0 6px;
+          font: 700 15px/1 var(--label); letter-spacing: .24em; text-transform: uppercase; color: #a8822f; }
+  .q__k .ico { width: 22px; height: 22px; color: var(--navy); }
+  .q__c { margin: 0; font: 400 19px/1.4 var(--body); color: var(--ink); }
+  .arr { position: absolute; top: 246px; width: 40px; height: 26px; color: var(--gold); }
+  .pin { position: absolute; height: 0; display: flex; align-items: center; gap: 10px; }
+  .pin__dot { width: 36px; height: 36px; margin-left: -18px; border-radius: 50%; background: var(--navy); border: 2px solid #fff;
+              display: grid; place-items: center; color: var(--gold); flex: none; }
+  .pin__dot .ico { width: 20px; height: 20px; }
+  .pin__lbl { background: #fff; padding: 7px 12px; border-radius: 3px; border: 1px solid rgba(21,74,124,.18);
+              font: 700 13px/1 var(--label); letter-spacing: .14em; text-transform: uppercase; color: var(--navy); white-space: nowrap; }
+</style>
+</head>
+<body>
+<section class="slide">
+
+  <div class="scene"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Our Process</p>
+    <h1 class="title">Planning isn’t a one time event</h1>
+  </header>
+  <p class="tag">It’s a lifelong process broken into 3 questions – asking them again and again</p>
+
+  <div class="q" style="left:80px">
+    <h2>Where are you today?</h2>
+    <p class="q__k"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232,102c0,66-104,122-104,122S24,168,24,102A54,54,0,0,1,78,48c22.59,0,41.94,12.31,50,32,8.06-19.69,27.41-32,50-32A54,54,0,0,1,232,102Z" opacity="0.2"/><path d="M178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40ZM128,214.8C109.74,204.16,32,155.69,32,102A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,155.61,146.24,204.15,128,214.8Z"/></svg>Honesty</p>
+    <p class="q__c">Know where you are.<br>Be real with yourself.</p>
+  </div>
+  <div class="q" style="left:680px">
+    <h2>How do you get there?</h2>
+    <p class="q__k"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,48V216a8,8,0,0,1-8,8H56a8,8,0,0,1-8-8V48a8,8,0,0,1,8-8H96a39.83,39.83,0,0,0-8,24v8h80V64a39.83,39.83,0,0,0-8-24h40A8,8,0,0,1,208,48Z" opacity="0.2"/><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></svg>Plan of Action</p>
+    <p class="q__c">Map the steps.<br>Commit and follow through.</p>
+  </div>
+  <div class="q" style="left:1280px">
+    <h2>Where do you want to go?</h2>
+    <p class="q__k"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208,104a79.86,79.86,0,0,1-30.59,62.92A24.29,24.29,0,0,0,168,186v6a8,8,0,0,1-8,8H96a8,8,0,0,1-8-8v-6a24.11,24.11,0,0,0-9.3-19A79.87,79.87,0,0,1,48,104.45C47.76,61.09,82.72,25,126.07,24A80,80,0,0,1,208,104Z" opacity="0.2"/><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></svg>Imagination</p>
+    <p class="q__c">Picture your future.<br>Dream big and beyond.</p>
+  </div>
+  <svg class="arr" style="left:636px" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg>
+  <svg class="arr" style="left:1244px" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg>
+
+  <div class="pin" style="left:878px; top:546px"><span class="pin__dot"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M176,128a48,48,0,1,1-48-48A48,48,0,0,1,176,128Z" opacity="0.2"/><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></svg></span><span class="pin__lbl">Define your goals</span></div>
+  <div class="pin" style="left:820px; top:639px"><span class="pin__dot"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232,56V200H160a32,32,0,0,0-32,32,32,32,0,0,0-32-32H24V56H96a32,32,0,0,1,32,32,32,32,0,0,1,32-32Z" opacity="0.2"/><path d="M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z"/></svg></span><span class="pin__lbl">Assess &amp; learn</span></div>
+  <div class="pin" style="left:747px; top:705px"><span class="pin__dot"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M176,56a24,24,0,1,1-24-24A24,24,0,0,1,176,56Z" opacity="0.2"/><path d="M152,88a32,32,0,1,0-32-32A32,32,0,0,0,152,88Zm0-48a16,16,0,1,1-16,16A16,16,0,0,1,152,40Zm67.31,100.68c-.61.28-7.49,3.28-19.67,3.28-13.85,0-34.55-3.88-60.69-20a169.31,169.31,0,0,1-15.41,32.34,104.29,104.29,0,0,1,31.31,15.81C173.92,186.65,184,207.35,184,232a8,8,0,0,1-16,0c0-41.7-34.69-56.71-54.14-61.85-.55.7-1.12,1.41-1.69,2.1-19.64,23.8-44.25,36.18-71.63,36.18A92.29,92.29,0,0,1,31.2,208,8,8,0,0,1,32.8,192c25.92,2.59,48.47-7.49,67-30,12.49-15.14,21-33.61,25.25-47C86.13,92.34,61.27,111.63,61,111.84A8,8,0,1,1,51,99.36c1.5-1.2,37.22-29,89.51,6.57,45.47,30.91,71.93,20.31,72.18,20.19a8,8,0,1,1,6.63,14.56Z"/></svg></span><span class="pin__lbl">Take action</span></div>
+  <div class="pin" style="left:878px; top:770px"><span class="pin__dot"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128a88,88,0,1,1-88-88A88,88,0,0,1,216,128Z" opacity="0.2"/><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></svg></span><span class="pin__lbl">Stay focused &amp; adapt</span></div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p10 · Advisory Fees</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+  /* One of Pharos' own pages (1–10), rebuilt so the fee table can be restyled and edited.
+     Figures are unchanged; typo fixes are logged in CHANGES.md. */
+  .title { font-size: 58px; }
+
+  .intro { position: absolute; left: var(--margin); top: 262px; width: 600px; }
+  .intro .h3 { font-size: 38px; margin: 0 0 30px; }
+  .intro .body { font-size: 24px; line-height: 1.5; color: var(--ink-soft); }
+  .intro .body + .body { margin-top: 22px; }
+
+  /* fee table: real <table> so every figure imports into Canva as its own editable text */
+  .fees { position: absolute; left: 790px; right: var(--margin); top: 262px; border-collapse: collapse; width: calc(100% - 790px - var(--margin)); }
+  .fees th {
+    background: var(--navy); color: var(--white); border-top: 4px solid var(--gold);
+    font: 700 14px/1 var(--label); letter-spacing: .2em; text-transform: uppercase;
+    padding: 22px 26px; text-align: left; white-space: nowrap;
+  }
+  .fees td { padding: 0 26px; height: 86px; border-bottom: 1px solid var(--hair); vertical-align: middle; background: var(--white); }
+  .fees tbody tr:nth-child(even) td { background: var(--pale); }
+  .fees tbody tr:last-child td { border-bottom: 2px solid var(--navy); }
+
+  .fees .tier { width: 112px; }
+  .fees .tier span {
+    display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%;
+    border: 2px solid var(--gold); color: var(--navy);
+    font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 21px; letter-spacing: .02em;
+  }
+  .fees .aum { font: 500 23px/1.2 var(--body); color: var(--ink); letter-spacing: .005em; white-space: nowrap; }
+  .fees .fee {
+    font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60;
+    font-size: 36px; line-height: 1; letter-spacing: -0.01em; color: var(--navy); white-space: nowrap;
+  }
+  .fees .blend { font: 700 23px/1.2 var(--body); color: var(--navy); letter-spacing: .005em; white-space: nowrap; }
+  .fees small { font: 400 17px/1 var(--body); color: var(--ink-mute); letter-spacing: .01em; }
+
+  .sources { bottom: 150px; font-style: italic; font-size: 13px; }
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="wm wm--soft"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Your Planning Pathway</p>
+    <h1 class="title">Advisory fees, transparently structured.</h1>
+  </header>
+
+  <div class="intro">
+    <h2 class="h3">Your Goals. Our Guidance.</h2>
+    <p class="body">Annual advisory fees are charged as a percentage of assets under management, billed quarterly in arrears. Fees decline as assets reach each tier — applied marginally, not on aggregate.</p>
+    <p class="body">Fees charged quarterly at the end of each quarter, drawn directly from the accounts.</p>
+  </div>
+
+  <table class="fees">
+    <thead>
+      <tr><th>Tier</th><th>Assets Under Management</th><th>Annual Fee</th><th>Blended Fee</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="tier"><span>I</span></td><td class="aum">Up to $99,999</td><td class="fee">1.75%</td><td class="blend">1.75%</td></tr>
+      <tr><td class="tier"><span>II</span></td><td class="aum">$100,000 – $799,999</td><td class="fee">1.35%</td><td class="blend">1.75% – 1.49%</td></tr>
+      <tr><td class="tier"><span>III</span></td><td class="aum">$800,000 – $4,999,999</td><td class="fee">1.00%</td><td class="blend">1.49% – 1.16%</td></tr>
+      <tr><td class="tier"><span>IV</span></td><td class="aum">$5,000,000 – $9,999,999</td><td class="fee">0.80%</td><td class="blend">1.16% – 1.03%</td></tr>
+      <tr><td class="tier"><span>V</span></td><td class="aum">$10 million and above</td><td class="fee">0.5% <small>or less</small></td><td class="blend">1.03% <small>or less</small></td></tr>
+    </tbody>
+  </table>
+
+  <div class="sources">
+    <p>Fees as of 8/18/26. The Fees shown are composite fees derived from the fee schedule for the relevant investment option and are based on the asset level invested in each option. The composite fee for any particular investment option (and, therefore, for your account overall) will vary over time due to fluctuations in the asset level being invested. In addition, if you have multiple accounts that may be householded to meet higher fee breakpoints, the fees may be lower than those presented. The Annual Advisory Fee may be calculated according to a “tiered” fee schedule with different fee rates in each tier that may be applied as your account’s assets in the Program increase/decrease; or may be a fixed percentage rate that does not vary (called an “Annual Fee Schedule”). Your Advisor selects the Annual Advisory Fee method, and it is stated in your Statement of Investment Selection document. The Annual Advisory Fee is billed to your Program account quarterly in advance. Fees do not include any transaction fees that may apply. Fees do not include any investment fees charged by any mutual funds or exchange traded funds (ETFs). For more information on fees, see the following (as applicable): the Northwestern Mutual Signature Advisory Programs Client Agreement, Signature Advisory Program disclosure brochure and Statement of Investment Selection.</p>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

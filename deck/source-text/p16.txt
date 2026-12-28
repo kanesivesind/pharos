@@ -1,0 +1,10 @@
+Asset Quilt - Diversification
+
+Source: 92-1061-07 (REV 0226) See important disclosures on page 2.
+* Compounded returns are measured by the geometric mean of a given portfolio, which takes into account the sequence of returns over a given period of time and more accurately shows the portfolio’s performance over that period of time, as compared to a simple average.
+**Standard deviation is the measure of total volatility in a portfolio. It shows how widely a portfolio’s returns have varied around the average over a period of time. Standard deviations on this chart were calculated using monthly returns.
+Source: 2026 Morningstar
+This chart is for illustrative purposes only and not indicative of any investment. The data assumes reinvestment of all income and does not account for taxes or transaction costs. This chart is based upon past index performance and is not indicative of future results. Indexes are unmanaged and
+cannot be invested in directly. Diversification does not guarantee a profit or protect against a loss. Note that the diversified portfolio’s assets were rebalanced monthly in order to maintain the designated allocations throughout the period.
+
+

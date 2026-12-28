@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p27 · Our Capabilities</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+  /* Same cell language as p4 (Areas of Expertise): hairline grid, gold tab on the top rule, gold italic number, serif heading. */
+  .grid {
+    position: absolute; left: var(--margin); right: var(--margin); top: 232px;
+    display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 0; row-gap: 44px;
+  }
+  .g { position: relative; padding: 22px 30px 4px 26px; border-top: 1px solid var(--rule); }
+  .g::before { content: ""; position: absolute; left: 0; top: -2px; width: 76px; height: 4px; background: var(--gold); }
+  .g + .g { border-left: 1px solid var(--hair); }
+  .g.g--row2 { border-left: 0; }
+  .g--wide { grid-column: span 2; }
+  .g .num { display: block; margin-bottom: 10px; }
+  .g .h3 { font-size: 26px; margin-bottom: 16px; }
+  .g .list { font: 400 16.5px/1.38 var(--body); color: var(--ink); }
+  .g .list li + li { margin-top: 5px; }
+  .g--wide .list { columns: 2; column-gap: 40px; }
+  .g--wide .list li { break-inside: avoid; }
+  .sub { list-style: none; margin: 5px 0 0; padding: 0; color: var(--ink-soft); }
+  .sub li { position: relative; padding-left: 18px; }
+  .sub li::before { content: "–"; position: absolute; left: 0; color: var(--gold); }
+  .list .sub li::before { background: none; width: auto; height: auto; top: 0; border-radius: 0; }
+  .sub li + li { margin-top: 4px; }
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="wm wm--soft"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Pharos Wealth Partners</p>
+    <h1 class="title">Our Capabilities</h1>
+  </header>
+
+  <div class="grid">
+    <section class="g">
+      <span class="num">01</span><h2 class="h3">General Planning</h2>
+      <ul class="list">
+        <li>Goal achievement</li><li>Major purchases</li><li>Debt management</li><li>Student loan &amp; Education planning</li><li>Cash flow analysis</li>
+      </ul>
+    </section>
+    <section class="g">
+      <span class="num">02</span><h2 class="h3">Business Planning</h2>
+      <ul class="list">
+        <li>Continuity &amp; succession planning</li><li>Ownership structures</li><li>Employee benefits</li><li>Key employee retention</li><li>Retirement savings</li>
+      </ul>
+    </section>
+    <section class="g">
+      <span class="num">03</span><h2 class="h3">Tax Planning</h2>
+      <ul class="list">
+        <li>Efficient deferrals</li><li>Liquidation &amp; distribution</li><li>Qualified vs non-qual asset management</li><li>Long term tax mitigation strategies</li>
+      </ul>
+    </section>
+    <section class="g">
+      <span class="num">04</span><h2 class="h3">Risk Management</h2>
+      <ul class="list">
+        <li>Core income protection
+          <ul class="sub"><li>Life insurance planning</li><li>Income protection planning</li><li>Long term care planning</li></ul>
+        </li>
+        <li>Emergency fund strategies</li><li>Employee benefit reviews</li>
+      </ul>
+    </section>
+
+    <section class="g g--row2 g--wide">
+      <span class="num">05</span><h2 class="h3">Wealth Accumulation</h2>
+      <ul class="list">
+        <li>Professional asset management</li><li>Active portfolio tilting</li><li>Rebalancing</li><li>Tax loss harvesting</li><li>Qualified retirement account planning</li><li>Risk tolerance analysis</li><li>Investment behavior coaching</li>
+        <li>Savings strategies</li><li>Asset allocation analysis</li><li>Asset location strategies</li><li>Tax efficient accumulation</li><li>Diversification</li><li>Access to lending solution leveraging current assets</li>
+      </ul>
+    </section>
+    <section class="g" style="border-left:1px solid var(--hair)">
+      <span class="num">06</span><h2 class="h3">Retirement Planning</h2>
+      <ul class="list">
+        <li>Projections and spending analysis</li><li>RMD projections and solutions</li><li>Social security timing</li><li>Medicare Planning</li><li>Lifetime guaranteed income planning</li><li>Tax bracket management</li><li>Roth conversion planning</li><li>Time weighted asset allocation planning</li>
+      </ul>
+    </section>
+    <section class="g">
+      <span class="num">07</span><h2 class="h3">Estate, Charitable Giving &amp; Legacy Planning</h2>
+      <ul class="list">
+        <li>General estate planning overview</li><li>Estate tax planning</li><li>Beneficiary &amp; titling</li><li>Charitable giving strategies</li><li>Legacy goal planning</li><li>Review of estate documents (wills, trusts, POA)</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <div class="band__note"><p>This publication is not intended as legal or tax advice. Financial Representatives do not render tax advice. Consult with a tax professional for tax advice that is specific to your situation. All investments carry some level of risk, including loss of principal invested. No investment strategy can assure a profit and does not protect against loss in declining markets.</p></div>
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "purpose": "p31 7 Year Question: Pharos asked for a photo that makes you feel you're sitting in front of a doctor",
+  "prompt": "Photorealistic editorial photograph taken from the patient's point of view, seated across a warm wooden desk from a doctor in a bright, calm private medical office. The doctor is a man in his mid fifties with short graying hair, a neatly trimmed gray beard and thin rectangular glasses, wearing a crisp white coat over a light blue collared shirt, a stethoscope around his neck. He sits behind the desk leaning slightly forward, forearms resting on the desk with his hands loosely folded on top of a closed patient folder, looking directly at the viewer with a kind, calm, serious expression, as if he is about to share important news. Soft-focus background: a large window with sheer white curtains letting in soft diffused daylight from the left, a bookshelf, a small green plant, pale gray-blue walls. Palette of clean whites, soft cool blues and deep navy accents with warm natural wood. Quiet, dignified, reassuring mood. Shot on a full-frame camera with a 50mm lens at seated eye level, shallow depth of field, the doctor in sharp focus, the near edge of the desk softly out of focus at the bottom of the frame. Natural skin texture, realistic and understated, not glossy, not staged.",
+  "negative_prompt": "text, letters, words, numbers, legible writing, logos, name badge text, watermark, blurry subject, distorted face, extra fingers, extra limbs, malformed stethoscope, cartoon, illustration, 3d render, oversaturated, harsh flash lighting, hospital bed, blood, needles, syringes, dramatic or sad mood, crying, smiling broadly",
+  "settings": {
+    "resolution": "2K",
+    "aspect_ratio": "1:1",
+    "lighting": "soft diffused window",
+    "color_grading": "clean cool neutral"
+  }
+}

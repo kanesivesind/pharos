@@ -1,0 +1,16 @@
+The Power of the Portfolio
+
+Source 29-4692
+Bonds, real estate and equities and their performance are represented by the following indices, respectively: BarCap US Agg Bond TR USD, NCREIF Property, and S&P 500 TR.
+All those points in the graph assume no taxes or transaction costs.
+* Average annual dividend interest rate (DIR) for unborrowed funds for most permanent life insurance policies with direct recognition for the years 2005-2024. The primary
+function of permanent life insurance is to provide a death benefit. The volatility of the DIR does not reflect that of the underlying assets of the general account portfolio in
+part because determination of the DIR in any given year considers investment performance over a period of years. The DIR is not the rate of return on a policy and is only one
+factor for determining the permanent life insurance dividend. Currently, nearly 65% of our whole life insurance dividend payout is a result of our persistency, favorable
+mortality costs and diligent expense management. Policy value is best measured by annual studies of long-term performance and not by one component of the dividend
+scale, such as the DIR. For more information regarding the DIR and our dividends, see Reporting Considerations on the next page.
+
+Source: 29-4692
+5 Source: S&P Capital IQ Pro, 12/24.
+
+

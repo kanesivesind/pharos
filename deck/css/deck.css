@@ -1,0 +1,146 @@
+/* Pharos prospect deck — shared frame + tokens.
+   Canvas matches their Canva doc: 1920x1080 (exports to 1440x810pt PDF, same as the Canva export).
+   Fonts are free stand-ins for the Canva originals:
+     Source Serif 4 (900, opsz 60)  -> Chronicle Display Black
+     Montserrat 700                 -> Gotham Bold (eyebrows)
+     Helvetica Neue                 -> Helvetica Now Text
+   Compliance: nothing on a slide may render below 10px (= "10" in their Canva doc). Fine print here is 12.5px+. */
+
+@font-face { font-family: "Pharos Display"; src: url(../fonts/sourceserif-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; }
+@font-face { font-family: "Pharos Display"; src: url(../fonts/sourceserif-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; }
+@font-face { font-family: "Pharos Label"; src: url(../fonts/montserrat-normal.woff2) format("woff2"); font-weight: 100 900; }
+
+:root {
+  --navy: #154a7c;
+  --navy-deep: #0f3a64;
+  --gold: #d0ad5c;
+  --gold-soft: #e9d6a6;
+  --wm: #e5ebf0;
+  --pale: #f3f6f9;
+  --pale-2: #e9eef4;
+  --ink: #333a42;
+  --ink-soft: #4a4f55;
+  --ink-mute: #6b7178;
+  --rule: #b4b4b4;
+  --hair: #d9dee5;
+  --white: #ffffff;
+  --display: "Pharos Display", "Chronicle Display", Georgia, serif;
+  --label: "Pharos Label", "Gotham", "Montserrat", Arial, sans-serif;
+  --body: "Helvetica Neue", "Helvetica Now Text", Helvetica, Arial, sans-serif;
+  --margin: 108px;
+}
+
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #d8dde3; }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.slide {
+  width: 1920px; height: 1080px;
+  position: relative; overflow: hidden;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 18px; line-height: 1.45; letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  page-break-after: always; break-after: page;
+}
+
+/* ---------- frame ---------- */
+.wm {
+  position: absolute; left: 1282px; top: 73px; width: 1047px; height: 1086px;
+  background: url(../assets/brand/watermark.png) no-repeat 0 0 / 100% 100%;
+  pointer-events: none;
+}
+.wm--soft { opacity: .6; }
+
+.band {
+  position: absolute; left: 0; right: 0; top: 945px; bottom: 0;
+  background: var(--navy); border-top: 4px solid var(--gold);
+  color: var(--white);
+}
+.band__logo { position: absolute; left: 87px; top: 47px; height: 38px; }
+.band__nm {
+  position: absolute; right: 75px; top: 55px;
+  font: 400 18px/1 var(--body); letter-spacing: .14em; text-transform: uppercase;
+}
+/* disclosure that fits inside the band (p6 precedent) */
+.band__note {
+  position: absolute; left: 330px; right: 400px; top: 50%; transform: translateY(-50%);
+  font: 400 12.5px/1.5 var(--body); letter-spacing: .01em; color: rgba(255,255,255,.9);
+}
+.band__note p { margin: 0; }
+
+/* ---------- header ---------- */
+.hd { position: absolute; left: var(--margin); top: 84px; right: var(--margin); }
+.eyebrow {
+  font: 700 17.5px/1 var(--label); letter-spacing: .3em; text-transform: uppercase;
+  color: var(--gold); margin: 0;
+}
+.title {
+  font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60;
+  font-size: 47px; line-height: 1.08; letter-spacing: -0.02em; color: var(--navy);
+  margin: 33px 0 0;
+}
+.lede { font: 400 26px/1.45 var(--body); color: var(--ink-soft); margin: 14px 0 0; letter-spacing: .01em; }
+
+/* ---------- shared bits ---------- */
+.num { font: italic 400 19px/1 var(--body); color: var(--gold); letter-spacing: .02em; }
+.h3 {
+  font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60;
+  font-size: 28px; line-height: 1.15; letter-spacing: -0.015em; color: var(--navy); margin: 0;
+}
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { position: relative; padding-left: 20px; }
+.list li::before {
+  content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px;
+  background: var(--gold); border-radius: 50%;
+}
+.list li + li { margin-top: 6px; }
+.small-caps {
+  font: 700 13px/1 var(--label); letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+}
+
+/* sources strip: long fine print that won't fit in the band */
+.sources {
+  position: absolute; left: var(--margin); right: var(--margin); bottom: 159px;
+  border-top: 1px solid var(--hair); padding-top: 14px;
+  font: 400 12.5px/1.5 var(--body); color: var(--ink-mute); letter-spacing: .005em;
+}
+.sources p { margin: 0; }
+.sources p + p { margin-top: 4px; }
+
+/* framed screenshot card (NM source visuals are used as-is, never recolored or cropped) */
+.shot {
+  position: relative; margin: 0; background: var(--white);
+  border: 1px solid #d3dae3; border-radius: 4px;
+  padding: 14px;
+}
+.shot img { display: block; width: 100%; height: auto; }
+
+/* ---------- content layouts for chart / text pages ---------- */
+/* stage = the area between header and footer band; pages position children inside it */
+.stage { position: absolute; left: var(--margin); right: var(--margin); top: 214px; bottom: 159px; }
+.stage--lede { top: 268px; }
+.stage--tall { bottom: 159px; }
+.center { display: flex; align-items: center; justify-content: center; }
+.shot img.native { width: auto; max-width: none; }
+
+/* sources set in a column beside a visual instead of a strip */
+.sources-col { font: 400 12.5px/1.5 var(--body); color: var(--ink-mute); letter-spacing: .005em; border-top: 1px solid var(--hair); padding-top: 14px; }
+.sources-col p { margin: 0; }
+.sources-col p + p { margin-top: 6px; }
+
+.pull {
+  font-family: var(--display); font-weight: 700; font-variation-settings: "opsz" 60;
+  font-size: 34px; line-height: 1.22; letter-spacing: -0.01em; color: var(--navy); margin: 0;
+}
+.pull::before { content: ""; display: block; width: 76px; height: 4px; background: var(--gold); margin-bottom: 22px; }
+.body { font: 400 21px/1.5 var(--body); color: var(--ink); margin: 0; }
+.list--lg { font: 400 21px/1.42 var(--body); color: var(--ink); }
+.list--lg li + li { margin-top: 12px; }
+.list--lg li::before { top: .6em; width: 8px; height: 8px; }
+
+/* No shadows or glows anywhere: Chrome writes blurred shadows into the PDF as soft-masked images, and
+   macOS Preview / Quick Look ignore the mask and paint them as solid rectangles. Borders only. */
+* { box-shadow: none !important; text-shadow: none !important; }

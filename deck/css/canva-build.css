@@ -1,0 +1,36 @@
+/* Canva-import build only — added on top of deck.css by scripts/build-canva.sh.
+   Fonts carry the PostScript names of Pharos' Canva fonts so Canva sets imported text in its own
+   Chronicle Display / Helvetica Now Text / Gotham (see scripts/make_canva_fonts.py). */
+@font-face { font-family: "Canva Display"; src: url(../fonts/canva/ChronicleDisplay-Black.ttf); font-weight: 100 1000; font-style: normal; }
+@font-face { font-family: "Canva Display"; src: url(../fonts/canva/SourceSerifPro-It.ttf); font-weight: 100 1000; font-style: italic; }
+@font-face { font-family: "Canva Label"; src: url(../fonts/canva/Gotham-Bold.ttf); font-weight: 100 1000; }
+@font-face { font-family: "Canva Body"; src: url(../fonts/canva/HelveticaNowText-Regular.ttf); font-weight: 100 450; font-style: normal; }
+@font-face { font-family: "Canva Body"; src: url(../fonts/canva/HelveticaNowText-Bold.ttf); font-weight: 451 1000; font-style: normal; }
+@font-face { font-family: "Canva Body"; src: url(../fonts/canva/HelveticaNowText-It.ttf); font-weight: 100 1000; font-style: italic; }
+
+:root {
+  --display: "Canva Display", Georgia, serif;
+  --label: "Canva Label", Arial, sans-serif;
+  --body: "Canva Body", Arial, sans-serif;
+}
+
+/* Canva's PDF importer drops word spaces in letter-spaced running text. Small-caps labels keep their tracking. */
+.slide, .lede, .body, .list, .sources, .sources-col, .band__note, .q__c, .pull { letter-spacing: 0 !important; }
+
+
+/* Oct 5 import findings:
+   - kerning pulled apostrophes past the next letter ("Mutual’s" came in as "Mutuals’"), and some intros lost
+     their word spaces. Kerning and ligatures off for the import.
+   - Canva merged each section label + title (+ the text under it) into one box and collapsed the line
+     spacing, so they overlapped. Most text blocks are drawn as their own group (opacity just under 1) and the
+     header is painted title-first, so Canva sees them as separate boxes.
+   - Helvetica Now sets wider than the stand-in, so disclosures in the footer band ran into
+     "Northwestern Mutual"; give them more room. */
+.slide, .slide * { font-kerning: none; font-variant-ligatures: none; }
+.hd { display: flex; flex-direction: column-reverse; }
+.hd .lede { order: 0; } .hd .title { order: 1; } .hd .eyebrow { order: 2; }
+.title, .lede, .body, .h3, .pull, .list, .sources, .sources-col, .band__note, .band__nm, .q, .num,
+.step__name, .step__mix, .p__name, .p__sub { opacity: .999; }
+/* Not on tracked labels (.eyebrow, .step__yrs): inside a group Canva turns their tracking into literal
+   spaces between letters ("F E E - B A S E D"). */
+.band__note { right: 470px; }

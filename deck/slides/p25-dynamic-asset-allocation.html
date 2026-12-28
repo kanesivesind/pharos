@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p25 · Dynamic Asset Allocation</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+.row { position: absolute; inset: 0; display: flex; gap: 64px; align-items: flex-start; }
+  .txt { flex: 1; display: flex; flex-direction: column; justify-content: space-between; height: 684px; padding: 6px 0 10px; }
+  .txt > .body { font-size: 27px; line-height: 1.48; color: var(--ink-soft); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { background: var(--pale); border-top: 3px solid var(--gold); padding: 28px 30px 32px; }
+  .panel h3 { font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 25px; line-height: 1.2;
+              letter-spacing: -0.01em; color: var(--navy); margin: 0 0 16px; }
+  .panel .list { font: 400 21px/1.4 var(--body); }
+  .panel .list li + li { margin-top: 10px; }
+  .note { font: 400 21px/1.5 var(--body); color: var(--ink); margin: 0; padding-left: 22px; border-left: 3px solid var(--navy); }
+  .row .shot img { height: 660px; width: auto; }
+  .band__note { font-size: 12px; left: 300px; right: 380px; }
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="wm wm--soft"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Investment Strategy</p>
+    <h1 class="title">Dynamic Asset Allocation</h1>
+  </header>
+
+  <div class="stage">
+    <div class="row">
+      <div class="txt">
+        <p class="body">Dynamic asset allocation is an ongoing process focused on adjusting the portfolios within your investment strategy targeted for the next 6-18 months.</p>
+        <div class="pair">
+          <div class="panel">
+            <h3>Dynamic asset allocation decisions are driven by:</h3>
+            <ul class="list"><li>Economic Policy</li><li>Monetary &amp; Fiscal Policy</li><li>Relative valuation</li></ul>
+          </div>
+          <div class="panel">
+            <h3>Sub Diversification Tilts</h3>
+            <ul class="list"><li>Investment Style: Growth vs Value</li><li>Sector weightings</li><li>Management Style Passive vs Active</li></ul>
+          </div>
+        </div>
+        <p class="note">Tactical asset allocation adjustments may be considered by NMWMC Investment Strategy Committee, where appropriate</p>
+      </div>
+      <figure class="shot"><img src="../assets/source/p25-dynamic-allocation.png" alt="Underweight, neutral and overweight positions by asset class"></figure>
+    </div>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <div class="band__note"><p>Source: 61-1349-01 (0325). The opinions expressed are those of Northwestern Mutual Wealth Management Company as of the date stated on this material and are subject to change. There is no guarantee that the forecasts made will come to pass. This material does not constitute individual investor advice and is not intended as an endorsement of any specific investment or security. Information and opinions are derived from proprietary and non-proprietary sources. Please remember that all investments carry some level of risk, including the potential loss of principal invested. Indexes and/or benchmarks are unmanaged and cannot be invested in directly. Returns represent past performance, are not a guarantee of future performance and are not indicative of any specific investment. Diversification and strategic asset allocation do not assure profit or protect against loss.</p></div>
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

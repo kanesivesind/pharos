@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p31 · 7 Year Question</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+.left { position: absolute; left: var(--margin); top: 214px; width: 900px; }
+  .left .body { font-size: 27px; color: var(--ink-soft); margin: 0 0 26px; }
+  .news { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--hair); }
+  .news li { display: grid; grid-template-columns: 64px 1fr; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--hair);
+             font: 400 26px/1.35 var(--body); color: var(--ink); }
+  .news .num { font-size: 22px; }
+  .check { position: absolute; left: var(--margin); top: 676px; width: 560px; background: var(--pale); border-top: 3px solid var(--gold); padding: 22px 28px 20px; }
+  .check h3 { font-family: var(--display); font-weight: 900; font-variation-settings: "opsz" 60; font-size: 24px; color: var(--navy); margin: 0 0 12px; letter-spacing: -0.01em; }
+  .check div { display: flex; align-items: center; gap: 16px; height: 36px; }
+  .check b { width: 20px; height: 20px; border: 2px solid var(--navy); border-radius: 3px; flex: none; }
+  .check span { flex: 1; border-bottom: 1px solid #b9c4d0; height: 1px; margin-top: 12px; }
+  /* photo panel: AI-generated consult scene (prompt in prompts/p31-doctor-consult-01.json), question set over a navy fade */
+  .panel { position: absolute; left: 1090px; right: var(--margin); top: 214px; bottom: 159px; overflow: hidden;
+           border-top: 4px solid var(--gold); background: var(--navy) url(../assets/gen/p31-doctor.jpg) no-repeat 50% 0 / cover; }
+  .panel::after { content: ""; position: absolute; inset: 0;
+                  background: linear-gradient(to bottom, rgba(15,58,100,0) 48%, rgba(15,58,100,.78) 72%, rgba(15,58,100,.96) 100%); }
+  .panel .q { position: absolute; left: 52px; right: 52px; bottom: 46px; z-index: 1; color: #fff;
+              font-family: var(--display); font-weight: 700; font-variation-settings: "opsz" 60; font-size: 46px; line-height: 1.15; letter-spacing: -0.012em; margin: 0; }
+  .panel .q::before { content: ""; display: block; width: 76px; height: 4px; background: var(--gold); margin-bottom: 22px; }
+</style>
+</head>
+<body>
+<section class="slide">
+
+  <header class="hd">
+    <p class="eyebrow">Your Goals</p>
+    <h1 class="title">7 Year Question</h1>
+  </header>
+
+  <div class="left">
+    <p class="body">You go to the doctor and they give you the following news:</p>
+    <ol class="news">
+      <li><span class="num">01</span>You only have 7 years left to live</li>
+      <li><span class="num">02</span>You will have perfect health up until the end</li>
+      <li><span class="num">03</span>When you go home you get a call about an inheritance and money is no longer an issue</li>
+    </ol>
+  </div>
+
+  <div class="check">
+    <h3>7 Year Checklist</h3>
+    <div><b></b><span></span></div><div><b></b><span></span></div><div><b></b><span></span></div>
+  </div>
+
+  <div class="panel" role="img" aria-label="A doctor across the desk, seen from the patient's chair">
+    <p class="q">How would you spend your time for those 7 years?</p>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>

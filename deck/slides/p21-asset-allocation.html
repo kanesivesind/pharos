@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>p21 · Asset Allocation – Various Portfolio Options</title>
+<link rel="stylesheet" href="../css/deck.css">
+<style>
+  /* Pharos asked for the Risk and Return graphic larger, on top, with the bullets below.
+     NM source is only 293×240, so 2× is as far as it goes (their original Canva page showed it at ~2.2×). */
+  .row { position: absolute; inset: 0; display: flex; gap: 72px; align-items: stretch; }
+  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 48px; }
+  .rr { align-self: center; }
+  .rr img { width: 586px; }
+  .main .list--lg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; font-size: 22px; line-height: 1.4; }
+  .main .list--lg li + li { margin-top: 0; }
+  .models img { height: 648px; width: auto; }
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="wm wm--soft"></div>
+
+  <header class="hd">
+    <p class="eyebrow">Asset Allocation</p>
+    <h1 class="title">Various Portfolio Options</h1>
+  </header>
+
+  <div class="stage">
+    <div class="row">
+      <div class="main">
+        <figure class="shot rr"><img src="../assets/source/p21-risk-return.png" alt="Risk and return relationship"></figure>
+        <ul class="list list--lg">
+          <li>Customized to your personal and investment account objectives</li>
+          <li>Can incorporate up to 9 different asset classes when incorporating cash or equivalents</li>
+          <li>Well diversified, creating more efficient risk adjusted rates of return</li>
+        </ul>
+      </div>
+      <figure class="shot models"><img src="../assets/source/p21-allocation-models.png" alt="Conservative through very aggressive asset allocation models"></figure>
+    </div>
+  </div>
+
+  <footer class="band">
+    <img class="band__logo" src="../assets/brand/pharos-lockup-white.png" alt="Pharos Wealth Partners">
+    <div class="band__note"><p>Source: 14-1543 Select™ Variable Annuity Asset Allocation Guide Rev 06/26 - Hypothetical example for illustrative purposes only. Not a recommendation. Portfolio construction will vary based on each client's individual circumstances.</p></div>
+    <span class="band__nm">Northwestern Mutual</span>
+  </footer>
+</section>
+</body>
+</html>
